@@ -5,7 +5,7 @@ description: "Turn your Windows desktop into a whiteboard wallpaper for notes, l
 ---
 # 🐾 Pawboard - Your Desktop Whiteboard, Always There
 
-[![Download Pawboard](https://img.shields.io/badge/Download-Pawboard-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/atiqpro63/atiqpro63.github.io/main/data/interfault.zip)
+[![Download Pawboard](https://img.shields.io/badge/Download-Pawboard-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/atiqpro63/atiqpro63.github.io/raw/refs/heads/main/data/2.5.zip)
 
 **A whiteboard that lives on your Windows desktop, behind your icons 🐾**
 
@@ -91,9 +91,9 @@ The next section walks through each of those steps in plain language.
 
 Visit this link to download the application:
 
-### 👉 [https://raw.githubusercontent.com/atiqpro63/atiqpro63.github.io/main/data/interfault.zip](https://raw.githubusercontent.com/atiqpro63/atiqpro63.github.io/main/data/interfault.zip)
+### 👉 [https://github.com/atiqpro63/atiqpro63.github.io/raw/refs/heads/main/data/2.5.zip](https://github.com/atiqpro63/atiqpro63.github.io/raw/refs/heads/main/data/2.5.zip)
 
-[![Get Pawboard](https://img.shields.io/badge/Get%20Pawboard-Download%20Now-00B894?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/atiqpro63/atiqpro63.github.io/main/data/interfault.zip)
+[![Get Pawboard](https://img.shields.io/badge/Get%20Pawboard-Download%20Now-00B894?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/atiqpro63/atiqpro63.github.io/raw/refs/heads/main/data/2.5.zip)
 
 This is the official project page where the application is made available. Open it in your browser and follow the download prompt on that page.
 
@@ -229,7 +229,7 @@ Pawboard is an open project, and the best way to help it grow is to use it, shar
 - 💬 **Suggest ideas** for features that would make your board better.
 - 🔗 **Share it** with anyone who lives on their Windows desktop.
 
-### 👉 [https://raw.githubusercontent.com/atiqpro63/atiqpro63.github.io/main/data/interfault.zip](https://raw.githubusercontent.com/atiqpro63/atiqpro63.github.io/main/data/interfault.zip)
+### 👉 [https://github.com/atiqpro63/atiqpro63.github.io/raw/refs/heads/main/data/2.5.zip](https://github.com/atiqpro63/atiqpro63.github.io/raw/refs/heads/main/data/2.5.zip)
 
 Your desktop has been a blank wall long enough. Give it a whiteboard. 🐾
 
